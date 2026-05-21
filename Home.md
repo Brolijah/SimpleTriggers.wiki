@@ -3,7 +3,8 @@ Or rather... it's mainly a big giant text dump for exported triggers.
 
 The json string for exporting a lot of triggers can be really verbose. You can strip out some values if you don't mind them being set to their defaults after being imported. In the future, I want to re-approach the JSON export by cleaning out "default" values.
 
-UCoB "NaelQuotes"-plogon style Triggers, makes nael quotes popup in the gimmick text.
+UCoB "NaelQuotes"-plogon style Triggers, makes nael quotes popup in the gimmick text.  
+If you want, you can customize the response text to show what you want, for example "OUT -> IN"
 ```json
 {"Name":"UCoB","enabled":true,"opened":true,"Triggers":[
 {"expression":"O hallowed moon, shine you the iron path!","response":"O hallowed moon, shine you the iron path!","enabled":true,"doPopup":true,"popupStyle":1},
