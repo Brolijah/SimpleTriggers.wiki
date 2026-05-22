@@ -20,3 +20,11 @@ If you want, you can customize the response text to show what you want, for exam
 {"expression":"From hallowed moon I descend,  upon burning earth to tread!","response":"From hallowed moon I descend, upon burning earth to tread!","doPopup":true,"popupStyle":1},
 {"expression":"From hallowed moon I bare iron,  in my descent to wield!","response":"From hallowed moon I bare iron, in my descent to wield!","doPopup":true,"popupStyle":1}]}
 ```
+
+This one's a joke trigger idea some friends gave me...  
+The Tyrant, Foot Connoisseur  
+```json
+{"Name":"Foot Meister","Triggers":[
+{"expression":"Show me your footwork","response":"Show me your feet!","doPopup":true,"popupStyle":1},
+{"expression":"It's Tyranny Time, folks! He knows no mercy, and he's never tasted defeat!","response":"He's never tasted your feet!","doPopup":true,"popupStyle":1}]}
+```
