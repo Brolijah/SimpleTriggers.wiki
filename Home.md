@@ -24,6 +24,7 @@ I haven't been in UCoB in a while, so I need to test if this is right. Nael quot
 
 Forlorn Maidens and The Forlorn  
 I *think* the second one is right. I know the first one is. But I haven't seen a larger "The Forlorn" in a while.  
+If you want it to be just a single trigger, you could remove everything after "drawn" and it would match both.  
 ```json
 {"Name":"Fates","Triggers":[
 {"expression":"The smell of death has drawn a Forlorn maiden to the battlefield!","response":"Forlorn Maiden spotted!","doResponseTTS":true,"doPopup":true,"popupStyle":1},
