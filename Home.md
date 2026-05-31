@@ -3,6 +3,7 @@ Or rather... it's mainly a big giant text dump for exported triggers.
 
 UCoB "BigNaelQuotes"-plogon style Triggers, makes nael quotes popup in the gimmick text.  
 If you want, you can customize the response text to show what you want, for example "OUT -> IN"  
+I haven't been in UCoB in a while, so I need to test if this is right. Nael quotes are weird cuz they have linebreaks (`\n`) in the raw string. The plugin replaces linebreaks with spaces before checking for matches.  
 ```json
 {"Name":"UCoB","Triggers":[
 {"expression":"O hallowed moon,  shine you the iron path!","response":"O hallowed moon, shine you the iron path!","doPopup":true,"popupStyle":1},
@@ -21,7 +22,8 @@ If you want, you can customize the response text to show what you want, for exam
 {"expression":"From hallowed moon I bare iron,  in my descent to wield!","response":"From hallowed moon I bare iron, in my descent to wield!","doPopup":true,"popupStyle":1}]}
 ```
 
-Forlorn Maidens and The Forlorn
+Forlorn Maidens and The Forlorn  
+I *think* the second one is right. I know the first one is. But I haven't seen a larger "The Forlorn" in a while.  
 ```json
 {"Name":"Fates","Triggers":[
 {"expression":"The smell of death has drawn a Forlorn maiden to the battlefield!","response":"Forlorn Maiden spotted!","doResponseTTS":true,"doPopup":true,"popupStyle":1},
