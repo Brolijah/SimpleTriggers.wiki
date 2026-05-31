@@ -21,6 +21,14 @@ If you want, you can customize the response text to show what you want, for exam
 {"expression":"From hallowed moon I bare iron,  in my descent to wield!","response":"From hallowed moon I bare iron, in my descent to wield!","doPopup":true,"popupStyle":1}]}
 ```
 
+Forlorn Maidens and The Forlorn
+```json
+{"Name":"Fates","Triggers":[
+{"expression":"The smell of death has drawn a Forlorn maiden to the battlefield!","response":"Forlorn Maiden spotted!","doResponseTTS":true,"doPopup":true,"popupStyle":1},
+{"expression":"The smell of death has drawn the Forlorn to the battlefield!","response":"The Forlorn spotted!!","doResponseTTS":true,"doPopup":true,"popupStyle":1}]}
+```
+
+
 This one's a joke trigger idea some friends gave me...  
 The Tyrant, Foot Connoisseur  
 ```json
